@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Weather App</title>
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <h1>Weather App</h1>
+      </header>
+
+      <main class="app-main">
+        <form id="search-form" class="search-form">
+          <input
+            id="location-input"
+            type="text"
+            placeholder="Write a city"
+          />
+          <button type="submit">Buscar</button>
+        </form>
+
+        <div class="unit-toggle">
+          <button id="unit-c" type="button" class="unit-btn active">°C</button>
+          <button id="unit-f" type="button" class="unit-btn">°F</button>
+        </div>
+
+        <div id="loading" class="loading hidden">Cargando...</div>
+        <div id="error" class="error hidden"></div>
+
+        <section id="weather-card" class="weather-card hidden">
+          <h2 id="weather-location"></h2>
+          <p id="weather-description"></p>
+          <p id="weather-temp" class="weather-temp"></p>
+          <p id="weather-feels"></p>
+          <p id="weather-extra" class="weather-extra"></p>
+
+          <h3>Próximos días</h3>
+          <div id="forecast" class="forecast"></div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
